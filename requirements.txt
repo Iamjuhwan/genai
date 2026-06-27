@@ -1,0 +1,9 @@
+datasets
+pandas
+pyarrow
+chromadb
+sentence-transformers
+google-genai
+fastapi
+uvicorn
+python-dotenv
